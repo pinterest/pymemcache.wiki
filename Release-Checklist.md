@@ -1,4 +1,4 @@
-- [ ] prepare release notes
+- [ ] prepare release notes, add them to `ChangeLog.rst`
 - [ ] Commit all of your changes: 
 - [ ] Update version number (can also be minor or major, the following example bumps a patch from 1.3.6 to 1.3.7)
 ```
