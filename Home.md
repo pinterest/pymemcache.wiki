@@ -1,3 +1,4 @@
 Welcome to the pymemcache wiki!
 
 * pypi release [checklist](wiki/Release-Checklist)
+* [pymemcache documentation](https://pymemcache.readthedocs.io/en/latest/)
