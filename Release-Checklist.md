@@ -2,7 +2,7 @@
 - [ ] Commit all of your changes: 
 - [ ] Update version number (can also be minor or major, the following example bumps a patch from 1.3.6 to 1.3.7)
 ```
-bumpversion --current-version 1.3.6 patch pymemcache/__init__.py
+bumpversion --current-version 1.3.6 patch pymemcache/__init__.py setup.cfg
 ```
 - [ ] Install the package again for local development, but with the new version number:
 ```
